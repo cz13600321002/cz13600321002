@@ -1,0 +1,8 @@
+[fred]
+# 免费申请: https://fred.stlouisfed.org/docs/api/api_key.html
+api_key = ""
+
+[proxy]
+# 留空则自动检测系统代理
+http_proxy = ""
+https_proxy = ""
